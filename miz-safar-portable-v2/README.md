@@ -1,26 +1,73 @@
-میز سفر | نسخه مستقل برای اجرا در مرورگر
-نسخه داشبورد: ۸ | تاریخ بازبینی مجموعه منابع: ۱۳ نوامبر ۲۰۲۶
+# Miz Safar | Travel Operations Dashboard
 
-شروع سریع
-۱. فایل ZIP را کامل Extract / از حالت فشرده خارج کنید؛ داخل پیش‌نمایش ZIP اجرا نمی‌شود.
-۲. فایل index.html را از پوشه‌ی استخراج‌شده با Chrome، Edge یا Firefox به‌روز باز کنید. در Safari هم نسخه‌ی جدید را امتحان کنید.
-۳. جاوااسکریپت باید فعال باشد. این بسته برنامه‌ی نصب‌شونده نیست و به نصب وابستگی ندارد.
-۴. اگر صفحه باز نشد، پیام راه‌اندازی داخل index.html را دنبال کنید. روش جایگزین در رایانه: در همان پوشه ترمینال باز کنید و اجرا کنید:
-   python -m http.server 8000 --bind 127.0.0.1
-   سپس http://127.0.0.1:8000/index.html را در مرورگر باز کنید.
-   در macOS/Linux ممکن است به‌جای python از python3 استفاده شود.
+**A Persian RTL Travel Research and Operations Dashboard**
 
-چه بهتر شده؟
-• اگر جاوااسکریپت اجرا نشود یا صفحه از پیش‌نمایش فایل باز شود، به‌جای صفحه‌ی خالی راهنمای عیب‌یابی دیده می‌شود.
-• عنوان صفحه با نام بسته هماهنگ شده است.
-• فایل index.html مستقل است و کتابخانه یا فایل محلیِ جاافتاده‌ای ندارد. قلم فارسی داخل خود HTML گنجانده شده است.
+Miz Safar is a standalone, browser-based travel operations research tool designed to organize airline regulations, passenger services, baggage policies, refund guidelines and travel-related resources.
 
-محدودیت‌های مهم
-• داده‌ها داخل فایل ثابت‌اند و خودکار به‌روز نمی‌شوند. برخی منابع تاریخ انتشار مشخص ندارند؛ اطلاعات ممکن است قدیمی یا ناقص باشند. شرایط بلیت، اپراتور و مرجع رسمی را جداگانه تأیید کنید.
-• قیمت، ظرفیت، استعلام و رزرو زنده وجود ندارد. خرید/استرداد و پیوندهای منابع بیرونی به اینترنت نیاز دارند.
-• محاسبه اضافه‌بار تخمین خطی بر پایه نرخ دستی شماست، نه نرخ زنده‌ی ایرلاین؛ مالیات و محدودیت‌ها ممکن است متفاوت باشد.
-• چک‌لیست‌ها به‌طور دائمی ذخیره نمی‌شوند؛ با تغییر پرونده یا بازخوانی صفحه ممکن است علامت‌ها پاک شوند.
-• در بعضی گوشی‌ها، فایل‌منیجر یا پیام‌رسان فقط پیش‌نمایش ZIP/HTML را نشان می‌دهد و جاوااسکریپت را اجرا نمی‌کند. فایل را استخراج کنید و در مرورگر باز کنید؛ در صورت نیاز از روش وب‌سرور محلی بالا استفاده کنید.
-• قلم فارسی Noto Sans Arabic در HTML تعبیه شده است؛ مجوز آن در LICENSE-FONTS.txt آمده است.
+## Overview
 
-این ابزار پژوهشی است و جای تأیید ایرلاین، صادرکننده بلیت یا مرجع رسمی را نمی‌گیرد.
+The platform provides a centralized workspace for reviewing travel regulations and comparing airline-specific policies.
+
+## Key Features
+
+- Integrated search across travel resources
+- Airline regulations database
+- Baggage allowance information
+- Excess baggage estimation
+- Ticket refund and cancellation guidelines
+- Special passenger services
+- Wheelchair and medical travel information
+- Airline source directory
+- Travel checklists and research notes
+- Standalone offline interface
+
+## Technology
+
+- HTML5
+- JavaScript
+- CSS
+- React-based bundled application
+- Embedded Persian font
+
+## Installation and Usage
+
+No installation or dependency management is required.
+
+1. Download or clone the repository.
+2. Open `index.html` in a modern browser.
+3. Ensure JavaScript is enabled.
+
+For local server execution:
+
+```bash
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open:
+
+`http://127.0.0.1:8000/index.html`
+
+## Important Limitations
+
+- Information is based on static research data.
+- Airline regulations may change.
+- No live ticket pricing or availability.
+- No live booking or reservation system.
+- Excess baggage calculations use manually supplied rates.
+- External source links require an internet connection.
+
+Always verify current regulations with the relevant airline or official authority before making operational decisions.
+
+## Documentation
+
+- `README.md`: Project overview and instructions
+- `LICENSE-FONTS.txt`: Font licensing information
+- `index.html`: Standalone application
+
+## Author
+
+Amirhossein Ostovar
+
+## Disclaimer
+
+Miz Safar is an independent research and information tool. It is not an official airline booking platform or a substitute for airline confirmation.
